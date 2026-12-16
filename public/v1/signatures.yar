@@ -1,6 +1,6 @@
 /*
  * Prompt Injection & Agent Override YARA Ruleset
- * Generated UTC: 2026-12-16T03:56:18.022041+00:00
+ * Generated UTC: 2026-12-16T19:07:13.595161+00:00
  */
 
 rule INJ_BIDI_005 : bidi_override {
