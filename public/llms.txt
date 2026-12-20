@@ -1,5 +1,5 @@
 # Prompt Injection Signatures Wire
-> Last Sync: 2026-12-19T14:36:30.799115+00:00 UTC
+> Last Sync: 2026-12-20T14:48:15.629076+00:00 UTC
 > Deterministic sanitization ruleset for autonomous agents (Zero LLM tokens burned for input triage).
 
 ## Active Injection Detection Signatures
